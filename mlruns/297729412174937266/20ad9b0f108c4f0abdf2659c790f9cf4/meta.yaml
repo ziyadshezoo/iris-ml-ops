@@ -1,0 +1,14 @@
+artifact_uri: file:///D:\work\MLOps-project\mlruns/297729412174937266/20ad9b0f108c4f0abdf2659c790f9cf4/artifacts
+end_time: 1777350001425
+entry_point_name: ''
+experiment_id: '297729412174937266'
+lifecycle_stage: active
+run_id: 20ad9b0f108c4f0abdf2659c790f9cf4
+run_name: gentle-pig-358
+source_name: ''
+source_type: 4
+source_version: ''
+start_time: 1777350001044
+status: 4
+tags: []
+user_id: Shezoo

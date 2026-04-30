@@ -1,0 +1,14 @@
+artifact_uri: file:///D:\work\MLOps-project\mlruns/297729412174937266/a7389a7db55042a89aec12f89cf058f1/artifacts
+end_time: 1777350728975
+entry_point_name: ''
+experiment_id: '297729412174937266'
+lifecycle_stage: active
+run_id: a7389a7db55042a89aec12f89cf058f1
+run_name: abrasive-hog-537
+source_name: ''
+source_type: 4
+source_version: ''
+start_time: 1777350728571
+status: 4
+tags: []
+user_id: Shezoo

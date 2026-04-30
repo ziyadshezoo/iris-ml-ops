@@ -1,0 +1,14 @@
+artifact_uri: file:///D:\work\MLOps-project\mlruns/297729412174937266/c1b5bc59698146d6b215fdca1a4fb25e/artifacts
+end_time: 1777350855854
+entry_point_name: ''
+experiment_id: '297729412174937266'
+lifecycle_stage: active
+run_id: c1b5bc59698146d6b215fdca1a4fb25e
+run_name: sedate-worm-182
+source_name: ''
+source_type: 4
+source_version: ''
+start_time: 1777350855493
+status: 4
+tags: []
+user_id: Shezoo

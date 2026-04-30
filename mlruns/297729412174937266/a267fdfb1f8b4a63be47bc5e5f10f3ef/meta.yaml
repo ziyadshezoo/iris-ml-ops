@@ -1,0 +1,14 @@
+artifact_uri: file:///D:\work\MLOps-project\mlruns/297729412174937266/a267fdfb1f8b4a63be47bc5e5f10f3ef/artifacts
+end_time: 1777350699372
+entry_point_name: ''
+experiment_id: '297729412174937266'
+lifecycle_stage: active
+run_id: a267fdfb1f8b4a63be47bc5e5f10f3ef
+run_name: crawling-roo-952
+source_name: ''
+source_type: 4
+source_version: ''
+start_time: 1777350699007
+status: 4
+tags: []
+user_id: Shezoo

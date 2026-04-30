@@ -1,0 +1,10 @@
+artifact_location: file:///D:\work\MLOps-project\mlruns/297729412174937266/models/m-1e0140fdf4a74732a67449038aaec67d/artifacts
+creation_timestamp: 1777350699267
+experiment_id: '297729412174937266'
+last_updated_timestamp: 1777350699342
+model_id: m-1e0140fdf4a74732a67449038aaec67d
+model_type: null
+name: iris_model
+source_run_id: a267fdfb1f8b4a63be47bc5e5f10f3ef
+status: 3
+status_message: null

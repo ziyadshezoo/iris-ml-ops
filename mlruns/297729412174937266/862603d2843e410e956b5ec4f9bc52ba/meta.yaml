@@ -1,0 +1,14 @@
+artifact_uri: file:///D:\work\MLOps-project\mlruns/297729412174937266/862603d2843e410e956b5ec4f9bc52ba/artifacts
+end_time: 1777350577322
+entry_point_name: ''
+experiment_id: '297729412174937266'
+lifecycle_stage: active
+run_id: 862603d2843e410e956b5ec4f9bc52ba
+run_name: angry-pig-566
+source_name: ''
+source_type: 4
+source_version: ''
+start_time: 1777350576924
+status: 4
+tags: []
+user_id: Shezoo
